@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CVCEC tại Việt Nam – Báo cáo hoạt động | CVCEC in Vietnam</title>
+<meta name="description" content="Báo cáo các hoạt động của Hội đồng Văn hóa & Giáo dục Canada – Việt Nam (CVCEC) tại Việt Nam. Activities of the Canada Vietnam Cultural & Educational Council in Vietnam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c80000;--red-600:#e01b1b;--red-700:#9e0000;--red-50:#fbefee;--maroon:#7a1517;--maroon-900:#3a0a0c;--cream:#f1eee8;--cream2:#f8f6f2;--sand:#e4ddd1;--gold:#e0a43a;--ink:#1f1416;--text:#3b3133;--muted:#6f6365;--line:#e4e1da;--white:#fff;--radius:20px;--shadow:0 1px 2px rgba(40,16,18,.05),0 12px 32px rgba(40,16,18,.08);--shadow-lg:0 24px 60px rgba(58,10,12,.18)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--text);background:var(--cream2);line-height:1.65;font-size:16px}
+a{color:var(--red-700)}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* language toggle */
+body.lang-vi .en,body.lang-en .vi{display:none!important}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(248,246,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;padding:10px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;line-height:1.15}
+.brand img{width:38px;height:38px;object-fit:contain}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+nav a{text-decoration:none;color:var(--text);font-weight:600;font-size:14px;padding:8px 12px;border-radius:999px}
+nav a:hover{background:var(--red-50);color:var(--red-700)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff!important;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:999px;border:0;cursor:pointer;font-size:15px;font-family:inherit;box-shadow:var(--shadow)}
+.btn:hover{background:var(--red-700)}
+.btn.ghost{background:#fff;color:var(--red-700)!important;border:2px solid var(--red)}
+.btn.ghost:hover{background:var(--red-50)}
+.btn.school{background:var(--gold);color:var(--maroon-900)!important}
+.btn.school:hover{background:#ca9026}
+.lang{border:1.5px solid var(--line);background:#fff;border-radius:999px;font-weight:700;font-size:13px;padding:7px 12px;cursor:pointer;color:var(--ink);font-family:inherit}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--maroon-900),var(--maroon) 55%,var(--red-700));color:#fff;padding:72px 0 64px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(224,164,58,.35),transparent 70%)}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:999px;font-weight:700;font-size:13px;letter-spacing:.02em}
+.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.15;margin:16px 0 14px;font-weight:800;max-width:780px}
+.hero p{font-size:18px;max-width:680px;color:#fbe9e7;margin:0 0 26px}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn.ghost{background:transparent;color:#fff!important;border-color:rgba(255,255,255,.7)}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.12)}
+/* sections */
+section{padding:64px 0}
+section.alt{background:var(--cream)}
+h2{font-size:clamp(24px,3.4vw,34px);color:var(--ink);margin:0 0 8px;line-height:1.25;font-weight:800}
+.lead{color:var(--muted);max-width:680px;margin:0 0 32px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:-34px;position:relative;z-index:2}
+.stat{background:#fff;border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);border-top:4px solid var(--red)}
+.stat b{display:block;font-size:30px;color:var(--red);font-weight:800;line-height:1.1}
+.stat span{color:var(--muted);font-size:14px}
+/* contact card */
+.contact{display:grid;grid-template-columns:200px 1fr;gap:28px;background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);align-items:center}
+.avatar{width:200px;height:200px;border-radius:50%;object-fit:cover;background:var(--red-50);border:6px solid var(--red-50)}
+.avatar-fallback{width:200px;height:200px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:64px;font-weight:800}
+.role{color:var(--red);font-weight:700;margin:0 0 8px}
+.contact h3{margin:0;font-size:26px;color:var(--ink)}
+.tag{display:inline-block;background:var(--red-50);color:var(--red-700);font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+/* timeline cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+.card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.card img.photo{width:100%;height:190px;object-fit:cover}
+.card .body{padding:20px 22px 24px}
+.when{font-size:12px;font-weight:800;color:var(--red);letter-spacing:.04em;text-transform:uppercase}
+.card h3{margin:6px 0 8px;font-size:19px;line-height:1.35;color:var(--ink)}
+.card p{margin:0;font-size:15px}
+.card.feature{grid-column:1/-1;flex-direction:row;border:2px solid var(--gold)}
+.card.feature .body{padding:28px}
+.badge{display:inline-block;background:var(--gold);color:var(--maroon-900);font-weight:800;font-size:12px;padding:4px 10px;border-radius:999px;margin-bottom:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.gallery figure{margin:0;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.gallery img{width:100%;height:190px;object-fit:cover}
+.gallery figcaption{padding:10px 14px 14px;font-size:14px;color:var(--muted)}
+.note{background:#fff;border:1.5px dashed var(--sand);border-radius:var(--radius);padding:18px 22px;color:var(--muted);font-size:14px}
+/* footer */
+footer{background:var(--maroon-900);color:#e9d6d4;padding:44px 0 30px}
+footer a{color:#fff}
+.foot{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start}
+footer small{display:block;margin-top:24px;opacity:.75;font-size:13px}
+@media(max-width:720px){.contact{grid-template-columns:1fr;text-align:center;justify-items:center}.card.feature{flex-direction:column}nav{margin-left:0}}
+</style>
+</head>
+<body class="lang-vi">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <img src="https://www.cvcec.org/assets/logo-mark.webp" alt="CVCEC" onerror="this.style.display='none'">
+      <span>CVCEC tại Việt Nam<small>Canada Vietnam Cultural &amp; Educational Council</small></span>
+    </a>
+    <nav>
+      <a href="#dau-moi"><span class="vi">Đầu mối</span><span class="en">Contact</span></a>
+      <a href="#hoat-dong"><span class="vi">Hoạt động</span><span class="en">Activities</span></a>
+      <a href="#sap-toi"><span class="vi">Sắp tới</span><span class="en">Upcoming</span></a>
+      <a class="btn school" href="https://vietclass.cvcec.org">← <span class="vi">Quay về Trường Tiếng Việt</span><span class="en">Back to the Vietnamese School</span></a>
+      <button class="lang" id="langBtn" type="button" aria-label="Đổi ngôn ngữ / Switch language">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="vi">Báo cáo hoạt động</span><span class="en">Activity report</span></span>
+    <h1><span class="vi">Những việc CVCEC đã và đang làm tại Việt Nam</span><span class="en">What CVCEC has been doing in Vietnam</span></h1>
+    <p><span class="vi">Từ giao lưu văn hóa, đồng hành cùng các chương trình tiếng Việt cho học viên quốc tế, đến những hoạt động chia sẻ với cộng đồng — tất cả vì một cây cầu giáo dục và văn hóa giữa Canada và Việt Nam.</span><span class="en">From cultural exchange and Vietnamese-language programs for international learners to community giving — all in service of an education and culture bridge between Canada and Vietnam.</span></p>
+    <div class="actions">
+      <a class="btn" href="#hoat-dong"><span class="vi">Xem các hoạt động</span><span class="en">See the activities</span></a>
+      <a class="btn ghost" href="https://vietclass.cvcec.org">← <span class="vi">Quay về Trường Tiếng Việt</span><span class="en">Back to the Vietnamese School</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap stats">
+  <div class="stat"><b>12/2024</b><span class="vi">Ra mắt chính thức CVCEC</span><span class="en">CVCEC officially launched</span></div>
+  <div class="stat"><b>~680</b><span class="vi">cốc giữ nhiệt trao tặng: 80 cốc ở Lũng Pèng (Cao Bằng) và gần 600 cốc tại Bệnh viện Đức Giang</span><span class="en">thermal cups given: 80 in Lũng Pèng (Cao Bằng) and nearly 600 at Duc Giang Hospital</span></div>
+  <div class="stat"><b>06/12/2026</b><span class="vi">Workshop 12 con giáp tại Hà Nội</span><span class="en">12 zodiac woodblock workshop in Hanoi</span></div>
+</div>
+
+<section id="dau-moi">
+  <div class="wrap">
+    <h2><span class="vi">Đầu mối liên hệ tại Việt Nam</span><span class="en">Main point of contact in Vietnam</span></h2>
+    <p class="lead"><span class="vi">Mọi đề nghị hợp tác, kết nối và hỏi thông tin về hoạt động của CVCEC tại Việt Nam, xin liên hệ cô Ngô Thu Hà.</span><span class="en">For partnerships, introductions and questions about CVCEC’s work in Vietnam, please contact Dr. Ngô Thu Hà.</span></p>
+    <div class="contact">
+      <div>
+        <img class="avatar" src="https://www.cvcec.org/images/w/image-high-q1fdw2.webp" alt="TS. Ngô Thu Hà, Chief Global Learning Officer, CVCEC"
+             onerror="this.outerHTML='<div class=&quot;avatar-fallback&quot;>NH</div>'">
+      </div>
+      <div>
+        <span class="tag"><span class="vi">Đầu mối chính</span><span class="en">Main contact</span></span>
+        <h3>TS. Ngô Thu Hà · Dr. Ngô Thu Hà</h3>
+        <p class="role">Chief Global Learning Officer, CVCEC</p>
+        <p><span class="vi">Có chuyên môn học thuật về ngôn ngữ và văn hóa, và đã dẫn dắt chương trình tiếng Việt của CVCEC dành cho người học quốc tế tại Việt Nam.</span><span class="en">Brings academic expertise in language and culture, and has led CVCEC’s Vietnamese program for international learners in Vietnam.</span></p>
+        <p style="margin-top:16px"><a class="btn" href="mailto:contact@cvcec.org?subject=CVCEC%20Vietnam%20-%20Dr.%20Ng%C3%B4%20Thu%20H%C3%A0">✉ <span class="vi">Liên hệ qua contact@cvcec.org</span><span class="en">Contact via contact@cvcec.org</span></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sap-toi" class="alt">
+  <div class="wrap">
+    <h2><span class="vi">Sắp diễn ra</span><span class="en">Coming up</span></h2>
+    <p class="lead"><span class="vi">Hoạt động mới nhất của CVCEC tại Hà Nội.</span><span class="en">CVCEC’s latest activity in Hanoi.</span></p>
+    <div class="grid">
+      <article class="card feature">
+        <img class="photo" src="images/workshop-12-con-giap.jpg" alt="" onerror="this.remove()" style="width:40%;height:auto;object-fit:cover">
+        <div class="body">
+          <span class="badge"><span class="vi">Mới nhất</span><span class="en">Latest</span></span>
+          <div class="when">06/12/2026 · Long Biên, Hà Nội</div>
+          <h3><span class="vi">Workshop in mộc bản 12 con giáp cùng nghệ nhân Công Đạt</span><span class="en">12 zodiac woodblock printing workshop with artisan Công Đạt</span></h3>
+          <p><span class="vi">Chương trình phối hợp giữa CVCEC và VICEE, dành cho cả người Việt và bạn bè quốc tế. Người tham gia tự tay lăn mực, in 12 con giáp từ những bản khắc có sẵn, nghe kể chuyện về từng con giáp và tính cách của chúng, rồi mang về một bức tranh in. Có đồ ăn nhẹ cho mỗi người, và sản phẩm thủ công để chọn mua ngay tại chỗ.</span><span class="en">A joint program of CVCEC and VICEE for Vietnamese and international guests. Participants ink and print the 12 zodiac animals from pre-carved woodblocks, hear the story and personality of each animal, and take one print home. Snacks are provided, and handmade items are available to buy on the day.</span></p>
+          <p style="margin-top:14px"><a class="btn" href="https://workshops.cvcec.org"><span class="vi">Xem chi tiết &amp; đăng ký</span><span class="en">Details &amp; registration</span></a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="hoat-dong">
+  <div class="wrap">
+    <h2><span class="vi">Các hoạt động đã thực hiện</span><span class="en">Activities so far</span></h2>
+    <p class="lead"><span class="vi">Một số hoạt động tiêu biểu của CVCEC tại Việt Nam, tổng hợp từ trang Facebook của hội đồng.</span><span class="en">Selected CVCEC activities in Vietnam, compiled from the council’s Facebook page.</span></p>
+    <div class="grid">
+
+      <article class="card">
+        <img class="photo" src="images/lung-peng.jpg" alt="Trao cốc giữ nhiệt và quà ấm cho học sinh điểm trường Lũng Pèng, Cao Bằng" onerror="this.remove()">
+        <div class="body">
+          <div class="when">01/2025 · Lũng Pèng · Bảo Lạc · Cao Bằng</div>
+          <h3><span class="vi">Mang hơi ấm đến điểm trường Lũng Pèng, Cao Bằng</span><span class="en">Spreading warmth to Lũng Pèng, Cao Bằng</span></h3>
+          <p><span class="vi">CVCEC phối hợp Southern Ontario Collegiate trao 80 cốc giữ nhiệt cùng quần áo ấm, đồ chơi và nhu yếu phẩm cho học sinh và các gia đình tại Trường Tiểu học Lũng Pèng, xã Huy Giáp, huyện Bảo Lạc. Chuyến đi hơn 800 km đường khó, đến nơi còn thiếu điện và nước sạch. Xin cảm ơn bà Nguyễn Thị Thu Hằng đã đồng hành suốt hành trình.</span><span class="en">CVCEC, with Southern Ontario Collegiate, delivered 80 thermal mugs, warm clothing, toys and essential supplies to students and families at Lũng Pèng Primary School, Huy Giáp Commune, Bảo Lạc District. The 800+ km journey led to a community with limited electricity and clean water. Heartfelt thanks to Ms. Nguyễn Thị Thu Hằng for her support throughout.</span></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="photo" src="images/dien-dan-ha-nam.jpg" alt="" onerror="this.remove()">
+        <div class="body">
+          <div class="when">24/06/2025 · Tam Chúc, Hà Nam</div>
+          <h3><span class="vi">Diễn đàn Đổi mới sáng tạo trong công nghiệp văn hóa và du lịch Việt Nam</span><span class="en">Forum on creative innovation in Vietnam’s cultural industries and tourism</span></h3>
+          <p><span class="vi">CVCEC tham dự diễn đàn do VNEI, Chân Tâm và ORCCED cùng các đơn vị tổ chức, tại Hội trường Cát Tường, khu khách xá Tam Chúc, để trao đổi cách văn hóa có thể trở thành động lực cho giáo dục và du lịch.</span><span class="en">CVCEC attended the forum organized by VNEI, Chân Tâm, ORCCED and partners at the Cát Tường Hall, Tam Chúc, to exchange ideas on how culture can drive education and tourism.</span></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="photo" src="images/tang-coc-duc-giang.jpg" alt="" onerror="this.remove()">
+        <div class="body">
+          <div class="when">02/07/2026 · Hà Nội</div>
+          <h3><span class="vi">Trao tặng gần 600 cốc giữ nhiệt cho bệnh nhân</span><span class="en">Nearly 600 thermal cups for patients</span></h3>
+          <p><span class="vi">CVCEC phối hợp Bệnh viện Đa khoa Đức Giang trao tặng gần 600 cốc giữ nhiệt cho người bệnh có hoàn cảnh khó khăn và người cao tuổi đang điều trị, như một cử chỉ sẻ chia trong quá trình chữa bệnh. Hai bên cũng bàn hướng hợp tác về đào tạo, trao đổi chuyên môn và các hoạt động an sinh xã hội.</span><span class="en">CVCEC and Duc Giang General Hospital gave nearly 600 thermal cups to patients in difficult circumstances and to elderly patients in treatment. The two sides also discussed future cooperation in training, professional exchange and social welfare.</span></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="photo" src="images/sen-viet-la-phong.jpg" alt="Áp phích Hành trình kết nối: Từ Sen Việt đến Lá Phong Canada" onerror="this.remove()" style="object-position:center 30%">
+        <div class="body">
+          <div class="when">21/04/2025 · Hà Nội</div>
+          <h3><span class="vi">Hành trình kết nối: Từ Sen Việt đến Lá Phong Canada</span><span class="en">A journey of connection: from the Vietnamese lotus to the Canadian maple leaf</span></h3>
+          <p><span class="vi">Buổi giao lưu văn hóa – giáo dục Việt Nam và Canada tại Trung tâm Giáo dục Nghệ thuật Stellami, Trường Đại học Ngoại ngữ – ĐHQG Hà Nội, do ORCCED và CVCEC phối hợp tổ chức: hoa sen và lá phong cùng mở ra một hành trình kết nối mới.</span><span class="en">A Vietnam–Canada cultural and education exchange at the Stellami Arts Education Center, University of Languages and International Studies (VNU Hanoi), co-organized by ORCCED and CVCEC.</span></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="photo" src="images/educap-ict-2025.jpg" alt="" onerror="this.remove()">
+        <div class="body">
+          <div class="when">2025</div>
+          <h3><span class="vi">Đồng hành cùng chương trình ICT 2025 của Educap</span><span class="en">Supporting Educap’s ICT 2025 program</span></h3>
+          <p><span class="vi">Chương trình của Educap mang đến cho các bạn từ Úc cơ hội khám phá Việt Nam, thực hành tiếng Việt và trải nghiệm văn hóa. CVCEC xin cảm ơn Educap đã tổ chức.</span><span class="en">Educap’s program gave friends from Australia the chance to explore Vietnam, practise Vietnamese and experience the culture. CVCEC thanks Educap for organizing it.</span></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="photo" src="images/uw-madison-vnu.jpg" alt="" onerror="this.remove()">
+        <div class="body">
+          <div class="when">2025 · Hà Nội</div>
+          <h3><span class="vi">Lễ bế giảng chương trình tiếng Việt và văn hóa cho sinh viên quốc tế</span><span class="en">Closing ceremony: Vietnamese language and culture program for international students</span></h3>
+          <p><span class="vi">Bà Trang Phan và TS. Ngô Thu Hà tham dự lễ bế giảng chương trình dành cho sinh viên University of Wisconsin–Madison và American Councils, do ĐHQG Hà Nội tổ chức, nhờ sự kết nối của bà Lê An Na.</span><span class="en">Ms. Trang Phan and Dr. Ngô Thu Hà attended the closing ceremony of the program for students of the University of Wisconsin–Madison and American Councils, organized by Vietnam National University, Hanoi, thanks to a connection by Ms. Lê An Na.</span></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="photo" src="images/quang-hoa-ao-dai.jpg" alt="" onerror="this.remove()">
+        <div class="body">
+          <div class="when">2024 · Huế</div>
+          <h3><span class="vi">Làm việc cùng nhà thiết kế Quang Hòa về áo dài</span><span class="en">Working with designer Quang Hòa on the áo dài</span></h3>
+          <p><span class="vi">Gặp gỡ và trao đổi với nhà thiết kế Quang Hòa, người hơn 20 năm gìn giữ và làm mới áo dài truyền thống, để lan tỏa văn hóa Việt Nam.</span><span class="en">A meeting with designer Quang Hòa, who has spent over 20 years preserving and refreshing the traditional áo dài, to promote Vietnamese culture.</span></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="photo" src="images/holmes-education.jpg" alt="" onerror="this.remove()">
+        <div class="body">
+          <div class="when">2024 · Hà Nội</div>
+          <h3><span class="vi">Kết nối Holmes Education Group với các đối tác giáo dục Việt Nam</span><span class="en">Connecting Holmes Education Group with Vietnamese education partners</span></h3>
+          <p><span class="vi">CVCEC hỗ trợ chuỗi cuộc gặp giữa Holmes Education Group với Galaxy Education, Đại học Kỹ thuật Lê Quý Đôn và Trường Quốc tế Nhật Bản (JIS) nhằm tăng cường hợp tác giáo dục.</span><span class="en">CVCEC facilitated meetings between Holmes Education Group and Galaxy Education, Le Quy Don Technical University and the Japanese International School (JIS) to strengthen educational collaboration.</span></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="photo" src="images/orcced.jpg" alt="" onerror="this.remove()">
+        <div class="body">
+          <div class="when">12/2024</div>
+          <h3><span class="vi">Hợp tác CVCEC × ORCCED</span><span class="en">CVCEC × ORCCED partnership</span></h3>
+          <p><span class="vi">CVCEC và Tổ chức Kết nối Phát triển Nguồn lực Văn hóa &amp; Giáo dục Việt Nam (ORCCED) công bố hợp tác, kết nối nguồn lực, thúc đẩy trao đổi văn hóa và mở rộng cơ hội giáo dục giữa Việt Nam và Canada.</span><span class="en">CVCEC and ORCCED (Organization for Resource and Cultural Connection in Education Development) announced a collaboration to connect resources, foster cultural exchange and widen educational opportunities between Vietnam and Canada.</span></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="photo" src="images/ra-mat-cvcec.jpg" alt="" onerror="this.remove()">
+        <div class="body">
+          <div class="when">12/2024</div>
+          <h3><span class="vi">Ra mắt chính thức CVCEC</span><span class="en">Official launch of CVCEC</span></h3>
+          <p><span class="vi">Sự kiện ra mắt Hội đồng Văn hóa &amp; Giáo dục Canada – Việt Nam, giới thiệu ban lãnh đạo và sứ mệnh xây dựng cầu nối trao đổi văn hóa và hợp tác giáo dục giữa hai nước.</span><span class="en">The launch of the Canada Vietnam Cultural &amp; Educational Council, introducing its leadership and its mission to build a bridge for cultural exchange and educational collaboration.</span></p>
+        </div>
+      </article>
+
+    </div>
+
+    <h3 style="margin:44px 0 14px;font-size:22px;color:var(--ink)"><span class="vi">Hình ảnh</span><span class="en">Photos</span></h3>
+    <div class="gallery">
+      <figure><img src="images/duc-giang-hanh-lang.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"><figcaption><span class="vi">Trao quà tại Bệnh viện Đa khoa Đức Giang</span><span class="en">Gift giving at Duc Giang General Hospital</span></figcaption></figure>
+      <figure><img src="images/be-giang-san-khau.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"><figcaption><span class="vi">Lễ bế giảng tại Đại học Ngoại ngữ, ĐHQG Hà Nội</span><span class="en">Closing ceremony at the University of Languages and International Studies, VNU Hanoi</span></figcaption></figure>
+      <figure><img src="images/dien-dan-ha-nam-2.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"><figcaption><span class="vi">Tại diễn đàn ở Hà Nam</span><span class="en">At the forum in Hà Nam</span></figcaption></figure>
+      <figure><img src="images/orcced.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"><figcaption><span class="vi">Buổi gặp gỡ CVCEC × ORCCED</span><span class="en">CVCEC × ORCCED meeting</span></figcaption></figure>
+    </div>
+
+    <p class="note" style="margin-top:24px"><span class="vi">Cập nhật thêm các hoạt động mới của CVCEC tại Việt Nam trên trang Facebook của chúng tôi.</span><span class="en">Follow CVCEC’s Facebook page for more updates on our activities in Vietnam.</span>
+    <a href="https://www.facebook.com/cvcec.org"><span class="vi">Facebook CVCEC</span><span class="en">CVCEC on Facebook</span> ↗</a></p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap" style="text-align:center">
+    <h2><span class="vi">Học tiếng Việt cùng Trâu Con</span><span class="en">Learn Vietnamese with Trâu Con</span></h2>
+    <p class="lead" style="margin-left:auto;margin-right:auto"><span class="vi">Trường Tiếng Việt Của Em là nền tảng học tiếng Việt và văn hóa của CVCEC.</span><span class="en">Trường Tiếng Việt Của Em is CVCEC’s Vietnamese language and culture learning platform.</span></p>
+    <a class="btn school" href="https://vietclass.cvcec.org">← <span class="vi">Quay về Trường Tiếng Việt</span><span class="en">Back to the Vietnamese School</span></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong style="color:#fff;font-size:18px">Canada Vietnam Cultural &amp; Educational Council (CVCEC)</strong><br>
+        <span>Suite 300, 192 Spadina Avenue, Toronto, ON M5T 2C2, Canada</span><br>
+        <a href="mailto:contact@cvcec.org">contact@cvcec.org</a>
+      </div>
+      <div>
+        <a href="https://www.cvcec.org">www.cvcec.org</a><br>
+        <a href="https://vietclass.cvcec.org">vietclass.cvcec.org</a><br>
+        <a href="https://www.facebook.com/cvcec.org">Facebook</a> · <a href="https://www.linkedin.com/company/cvcec/">LinkedIn</a> · <a href="https://www.youtube.com/@CVCEC2024">YouTube</a>
+      </div>
+    </div>
+    <small>© 2026 CVCEC. <span class="vi">Mọi quyền được bảo lưu.</span><span class="en">All rights reserved.</span></small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.body, btn=document.getElementById('langBtn');
+  function set(l){b.className='lang-'+l;document.documentElement.lang=l;btn.textContent=l==='vi'?'EN':'VI';try{localStorage.setItem('cvcec-lang',l)}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem('cvcec-lang')}catch(e){}
+  if(saved==='en')set('en');
+  btn.addEventListener('click',function(){set(b.classList.contains('lang-vi')?'en':'vi')});
+})();
+</script>
+</body>
+</html>
